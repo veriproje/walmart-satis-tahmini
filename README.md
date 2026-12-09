@@ -51,7 +51,12 @@ Walmart Recruiting - Store Sales Forecasting, Kaggle (2014). 45 mağaza, 2010-20
 https://www.kaggle.com/c/walmart-recruiting-store-sales-forecasting
 
 ## Ekip
-
+- Hayrünisa Kömürkuru
+- Betül Karaman
+- Rabia Işık
+- Nehir Uzunyayla
+- Sümeyye Özkaya
+  
 - 
 - 
 - 
